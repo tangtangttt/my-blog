@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="文章详情页">
+    <title>文章详情 | 墨言博客</title>
+    
+    <!-- 样式表 -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- 导航栏 (与首页相同) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="assets/icons/logo.svg" alt="Logo" class="nav-logo">
+                <span class="nav-title">墨言博客</span>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="index.html#articles">文章</a></li>
+                    <li><a href="index.html#about">关于</a></li>
+                    <li><a href="index.html#contact">联系</a></li>
+                </ul>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="切换主题">
+                    <img src="assets/icons/sun.svg" alt="Light" class="light-icon">
+                    <img src="assets/icons/moon.svg" alt="Dark" class="dark-icon">
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="菜单">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 文章内容区 -->
+    <main class="container post-container">
+        <article class="post-article" id="postArticle">
+            <!-- 文章内容会通过 JS 动态渲染 -->
+            <div class="loading-spinner">
+                <div class="spinner"></div>
+                <p>加载文章中...</p>
+            </div>
+        </article>
+        
+        <!-- 评论区 -->
+        <div class="comments-section">
+            <h3>评论区</h3>
+            <div class="comment-form">
+                <textarea placeholder="写下你的想法..." rows="4"></textarea>
+                <button class="btn btn-primary">发表评论</button>
+            </div>
+            <div class="comments-list" id="commentsList">
+                <!-- 评论会动态加载 -->
+                <div class="comment-card">
+                    <div class="comment-author">访客小明</div>
+                    <div class="comment-content">这篇文章写得真好！学到了很多。</div>
+                    <div class="comment-time">2024-01-15 10:30</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 返回顶部按钮 -->
+        <button id="backToTop" class="back-to-top" aria-label="返回顶部">↑</button>
+    </main>
+
+    <!-- 页脚 (与首页相同) -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <p>&copy; 2024 墨言博客. All rights reserved.</p>
+                <p>Powered by 纯手工打造 | 用思考记录时光</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">隐私政策</a>
+                <a href="#">友情链接</a>
+                <a href="#">联系我们</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript 文件 -->
+    <script src="js/utils.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
